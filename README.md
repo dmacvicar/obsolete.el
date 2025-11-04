@@ -4,6 +4,8 @@
 
 The idea would be to extend it with more tools to keep your configuration up to date with the current way of doing things.
 
+![screenshot](img/screenshot.png)
+
 ## Motivation
 
 I was playing with the [mu4e](https://www.djcbsoftware.nl/code/mu/mu4e.html) setting `mu4e-html2text-command` to revisit whether [shr](https://www.gnu.org/software/emacs/manual/html_node/eww/index.html) or piping via [w3m](https://w3m.sourceforge.net/) produced better results. I did not see any difference, and it took me a long time to realize the variable is obsolete and now the message view is [based on gnu and uses shr by default](https://www.djcbsoftware.nl/code/mu/mu4e/MSGV-Rich_002dtext-and-images.html).
